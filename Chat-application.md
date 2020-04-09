@@ -41,13 +41,13 @@ io.on('connection', socket => {
 
 Like mentioned, if your code is about the chat, it has to be inside the connection.
 
-__General usage__
+### General usage
 
 Server
 ```js
 //inside the connection
 
-socket.on('events', function(){
+socket.on('event', function(){
 } )
 ```
 Here the event is later used in the client-side which listens to the server.
@@ -60,10 +60,32 @@ With socket emit you send a message to everybody.
 
 Broadcast send it to everybody except yourself. This way you won't get dubbel messages.
 
-### Events
+### Events list
 
+* `'server message'` // on connect this message shows up
+* `'new-user'` // if input has been filled for the username, this wil show up after
+* `'user-connected'` // the message that get broadcasted at first login
+* `'send-chat-message'` 
+* `'chat-message'`
+* `'message-command'` // some triggers for the api fetch
+* `'command-message'` // the message that triggers the result from fetch
+* `'disconnect'` // bye bye user
 
-Client
+## Features
+
+### No no words
+
+This chat has a blacklist for curse words because this chat is PG13. Curse word are now rejected with the use of a Regex.
+
+```js
+noNoWords.forEach(word => {
+        data.message = data.message.replace(new RegExp(word, 'g'), '****')
+    })
 ```
 
-```
+
+### Giphies
+
+There is now a trigger when you want to use a random gif from [Giphy](www.giphy.com).
+Magic word is: `/g` and you can place whatever you want!
+
