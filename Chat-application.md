@@ -5,6 +5,7 @@
 ## Table of Contents
 1. [Introduction](#introduction)
 1. [Socket.io](#socket.io)
+1. [Api](#api)
 1. [Features](#features)
 
 ## Introduction
@@ -72,6 +73,28 @@ Broadcast send it to everybody except yourself. This way you won't get dubbel me
 * `'message-command'` // some triggers for the api fetch
 * `'command-message'` // the message that triggers the result from fetch
 * `'disconnect'` // bye bye user
+
+## Api
+
+This project uses the api from GIPHY where you can search up giphies. The limit has been set to 1 gif per search. So this is what gets rendered in the client.
+
+Json Data
+
+```
+{
+  frames: '52',
+  hash: 'dea757acbccd153e3a43a0c943211e5b',
+  height: '200',
+  mp4: 'https://media1.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.mp4?cid=9f4111ca4a3687ac83c34b6cba6f26a740763194d0785dc3&rid=giphy.mp4',
+  mp4_size: '188667',
+  size: '1532237',
+  url: 'https://media1.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif?cid=9f4111ca4a3687ac83c34b6cba6f26a740763194d0785dc3&rid=giphy.gif',
+  webp: 'https://media1.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.webp?cid=9f4111ca4a3687ac83c34b6cba6f26a740763194d0785dc3&rid=giphy.webp',
+  webp_size: '653964',
+  width: '400'
+}
+
+```
 
 ## Features
 
