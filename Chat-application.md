@@ -1,4 +1,6 @@
-# Real-time-web Socket.io
+# Real-time-web Socket.io Chat
+
+![Imgur](https://imgur.com/fm0CUbZ.png)
 
 ## Table of Contents
 1. [Introduction](#introduction)
